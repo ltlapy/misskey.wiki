@@ -1,5 +1,5 @@
 ## Backend
-- Increase character limits of smtpHost, smtpUser, smtpPass up to 256 characters ([#2](https://github.com/ltlapy/misskey/pull/2))
+- Increase character limits of smtpHost, smtpUser, smtpPass up to 256 characters ([#1](https://github.com/ltlapy/misskey/issues/1))
 
 
 ## Frontend
